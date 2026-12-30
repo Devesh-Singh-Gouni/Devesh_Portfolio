@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>Devesh Singh Gouni, backend developer</title>
+<meta name="claude:search" content="An interactive portfolio drawn as a pixel-art walk beside Naini Lake. Visitors walk a character along the shore, change the time of day, kick a football, and open projects that each have a small working demo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Devesh Singh Gouni is a backend developer from Haldwani. Walk along Naini Lake to see his projects, skills and research.">
+<meta property="og:title" content="Devesh Singh Gouni, backend developer">
+<meta property="og:description" content="Walk along Naini Lake to see my projects, including SyncRoll and Vaasio.">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="naini.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"></head>
+<body data-time="day">
+<canvas id="world" aria-hidden="true"></canvas>
+<header>
+<button id="home">Devesh</button>
+<nav aria-label="Sections"><button data-stop="projects">Projects</button><button data-stop="skills">Skills</button><button data-stop="about">About</button><button data-stop="contact">Contact</button><a href="Devesh_Resume.pdf" target="_blank" rel="noopener">Resume</a></nav>
+<div id="time"><button id="timename">Day</button><input id="clock" type="range" min="0" max="3" step="1" aria-label="Time of day"></div>
+<button id="sound" aria-pressed="false" aria-label="Sound"></button>
+</header>
+<main>
+<section id="intro"><h1><span class="sr">Devesh </span>SINGH GOUNI</h1><p>Backend developer and product builder</p><button class="btn" data-stop="projects">See my projects</button></section>
+<button id="prompt" hidden><kbd>E</kbd><span></span></button>
+<section id="panel" role="dialog" aria-labelledby="ptitle" hidden></section>
+</main>
+<footer>
+<button class="key" id="left" aria-label="Walk left">←</button><button class="key" id="right" aria-label="Walk right">→</button><span class="hint">Walk</span>
+<button id="jump"><kbd>Space</kbd><span id="jumplabel">Jump</span></button>
+<div id="map" role="group" aria-label="Map of the lakeside"><i id="you"></i></div>
+</footer>
+<noscript><p style="position:fixed;inset:auto 0 0;padding:1em;background:#fff;color:#000">This portfolio needs JavaScript. My resume is at <a href="Devesh_Resume.pdf">Devesh_Resume.pdf</a> and my email is deveshsg4@gmail.com.</p></noscript>
+<script src="sound.js"></script><script src="world.js"></script><script src="demos.js"></script><script src="site.js"></script>
+</body></html>
